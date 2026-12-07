@@ -19,7 +19,7 @@
   <!-- こみぐあい -->
   <url>
     <loc>https://ppoonn.net/komiguai/articles/</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -32,6 +32,12 @@
   <url>
     <loc>https://ppoonn.net/komiguai/articles/shinjuku-no-transfer/</loc>
     <lastmod>2026-10-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ppoonn.net/komiguai/articles/direct-vs-one-transfer/</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
