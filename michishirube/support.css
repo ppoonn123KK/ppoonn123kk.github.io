@@ -14,3 +14,4 @@ li+li{margin-top:.45em}
 a{color:#11634c;text-underline-offset:.18em}
 #policyText>p:first-child,footer{font-size:14px;color:#496058}
 footer{margin-top:44px;border-top:1px solid #dce4d7;padding-bottom:52px}
+header .language{font-size:15px;text-decoration:underline;text-underline-offset:4px;letter-spacing:0}html:lang(en) body{line-height:1.62}
